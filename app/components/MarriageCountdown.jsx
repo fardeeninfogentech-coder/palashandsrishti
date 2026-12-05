@@ -86,16 +86,16 @@ useEffect(() => {
           </p>
 
           <div className="flex flex-col justify-center items-center lg:ml-0 ml-24">
-            <h2 className="lg:text-7xl text-2xl text-center text-[#FFF5B9] lg:pt-20 font-Cormorant-upright pt-20">
+            <h2 className="lg:text-6xl text-2xl text-center text-[#FFF5B9] lg:pt-20 font-Cormorant-upright pt-20">
               With best Compliments <br />
               from
 
               <h2 className="lg:text-3xl text-xl text-center text-[#FFF5B9]  font-Cormorant-upright mt-2">
-               Shyam miluram chhabada <br/>
+               Shyam Miluram Chhabada <br/>
 Ram Ishwar Chhabada  <br/>
-Rajesh miluram chhabada  <br/>
-Amar chandrabhan chhabada  <br/>
-And Chhabada family
+Rajesh Miluram Chhabada  <br/>
+Amar Chandrabhan Chhabada  <br/>
+And Chhabada Family
               </h2>
             </h2>
          

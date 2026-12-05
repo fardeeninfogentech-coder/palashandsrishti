@@ -156,8 +156,6 @@ export default function Home() {
     bg-cover bg-no-repeat bg-top md:bg-center w-full md:px-4 sm:px-8 overflow-hidden relative">
 
 
-
-
         {/* Decorative Lamps - Natural Flow Pattern */}
         {/* Left-to-Right Lamps - Less crowded */}
         <FloatingLamp className="hidden lg:block absolute top-10 left-8 w-18 h-18 transform rotate-12 opacity-90" />
@@ -265,9 +263,9 @@ export default function Home() {
             />
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
-              With the joyful hearts and blessings from Our GrandParents <br />
-              <span className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[20px]">
-                dadiji & dadaji
+             With the heavenly blessings of Our GrandParents <br />
+              <span className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
+                Late Shri Miluram Chhabada Smt Mansha Chhabada
               </span>
             </p>
 
@@ -297,7 +295,7 @@ export default function Home() {
             text-[37px] sm:text-7xl lg:text-[60px] leading-tight font-bold">
               <span className="text-white font-Cormorant-upright text-center lg:mt-10 mt-4 
             md:text-7xl text-[60px] lg:text-[100px] leading-tight">&</span>   <br />
-              Srishti Vijay jugani
+              Srishti Vijay Jugani
             </h2>
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[16px] mt-2">

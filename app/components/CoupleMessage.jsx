@@ -11,7 +11,7 @@ export default function CoupleMessage() {
   return (
     <>
       <div className="bg-[url('/assets/couple_bg.png')] bg-cover bg-no-repeat">
-        <div className="lg:h-520 md:h-450 h-565 pt-2">
+        <div className="lg:h-320 md:h-230 h-440 pt-2">
           <h1 className="lg:text-[40px] md:text-3xl text-[44px] text-center text-[#FFF5B9] lg:pt-30 pt-12 font-parisienne">
             A message from the couple
           </h1>
@@ -22,11 +22,11 @@ export default function CoupleMessage() {
             journey even more special, we're so excited to celebrate this
             together!
           </h2>
-          <div className="w-full md:mt-32 mt-12">
+          {/* <div className="w-full md:mt-32 mt-12">
             <Swiper
               effect={"coverflow"}
               centeredSlides={true}
-              // slidesPerView={5}
+             
               breakpoints={{
                 0: {
                   slidesPerView: 1.5,
@@ -79,7 +79,7 @@ export default function CoupleMessage() {
                 <img src="/assets/Palash Rajesh chhabada6.webp" />
               </SwiperSlide>
             </Swiper>
-          </div>
+          </div> */}
 
           <h1 className=" lg:text-[100px] text-[60px] md:text-3xl text-center text-[#FFF5B9] lg:pt-32 pt-12 font-parisienne">
             A Guide for <br /> Guests
