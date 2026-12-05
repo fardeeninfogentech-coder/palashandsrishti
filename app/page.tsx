@@ -45,37 +45,34 @@ export default function Home() {
   const events = [
 
     {
-      title_ceremony: "Haldi",
-      image: "/assets/haldi.png",
-      date: "Saturday, January 30th 2027",
+      title_ceremony: "The Carnival Craze ",
+      image: "/assets/carnival.webp",
+      date: "Sunday, January 17th 2027",
       venue: "The Laali Imperial",
       venue_address: <>Old bypass, Nimbhora, MIDC, Badnera Rd, <br /> Amravati, Maharashtra 444605</>,
-      time: " 9:00 am onwards",
-      link: "https://maps.app.goo.gl/M5JXhzABf3duaxNz7?g_st=ic",
-    },
-
-
-
-
-
-    {
-      title_ceremony: "Bhaat",
-      image: "/assets/bhaat.png",
-      date: "Saturday, January 30th 2027",
-      venue: "The Laali Imperial",
-      venue_address: <>Old bypass, Nimbhora, MIDC, Badnera Rd, <br /> Amravati, Maharashtra 444605</>,
-      time: " 12:00 am onwards",
+      time: "2:00 pm onwards",
       link: "https://maps.app.goo.gl/M5JXhzABf3duaxNz7?g_st=ic",
     },
 
 
     {
-      title_ceremony: "Sangeet",
+      title_ceremony: "Ring ceremony / Reception",
+      image: "/assets/engagement.webp",
+      date: "Sunday, January 17th 2027",
+      venue: "The Laali Imperial",
+      venue_address: <>Old bypass, Nimbhora, MIDC, Badnera Rd, <br /> Amravati, Maharashtra 444605</>,
+      time: "8:00 pm onwards",
+      link: "https://maps.app.goo.gl/M5JXhzABf3duaxNz7?g_st=ic",
+    },
+
+
+    {
+      title_ceremony: "Baarat (Dhol & Dhoom)",
       image: "/assets/sangeet.webp",
-      date: "Saturday, January 30th 2027",
+      date: "Monday, January 18th 2027",
       venue: "The Laali Imperial",
       venue_address: <>Old bypass, Nimbhora, MIDC, Badnera Rd, <br /> Amravati, Maharashtra 444605</>,
-      time: "6:00 pm onwards",
+      time: "12:00 pm onwards",
       link: "https://maps.app.goo.gl/M5JXhzABf3duaxNz7?g_st=ic",
     },
 
@@ -83,7 +80,7 @@ export default function Home() {
     {
       title_ceremony: "Wedding",
       image: "/assets/shaadi.webp",
-      date: "Sunday, January 31st 2027",
+      date: "Monday, January 18th 2027",
       venue: "Hotel Prince Garden",
       venue_address: <>13, Vapi - Daman Main Rd,<br /> Somanth, Atiyawad, Ringanwada, Daman, <br />Dadra and  Nagar Haveli and Daman <br />and Diu 396210</>,
       time: "5:00 pm onwards",
@@ -151,7 +148,7 @@ export default function Home() {
         {playing ? "⏸" : "▶"}
       </button>
 
-      <audio ref={audioRef} src="/assets/garima.mp3" loop preload="auto" playsInline />
+      <audio ref={audioRef} src="/assets/song.mp3" loop preload="auto" playsInline />
 
       <div className="
     bg-[url('/assets/garima_mobile.webp')]
@@ -248,11 +245,11 @@ export default function Home() {
 
         <div className=" md:pt-24 pt-4 md:pb-50 lg:pb-160 relative z-10  px-4 md:px-0">
           <h2 className="text-[#15528A]  text-center leading-tight text-[36px] sm:text-5xl lg:text-[100px] md:pb-370 pb-0 flex flex-col items-center gap-y-2">
-            <span className="font-parisienne [text-shadow:2px_2px_4px_rgba(0,0,0,0.4)]">
-              Garima
+            <span className="great-vibes-regular [text-shadow:2px_2px_4px_rgba(0,0,0,0.4)]">
+              Palash
             </span>
             <span className="text-[14px] sm:text-3xl tracking-[6px] font-cormorant [text-shadow:2px_2px_4px_rgba(0,0,0,0.4)]">WEDS</span>
-            <span className="font-parisienne [text-shadow:2px_2px_4px_rgba(0,0,0,0.4)]">Vishal</span>
+            <span className="great-vibes-regular [text-shadow:2px_2px_4px_rgba(0,0,0,0.4)] md:mt-6 mt-2">Srishti</span>
           </h2>
 
           <div className="flex flex-col items-center text-center gap-6 mt-0  lg:pt-200 pt-150 3xl:pt-280">
@@ -267,9 +264,13 @@ export default function Home() {
               className="md:w-40 w-28 h-auto"
             />
 
-            <h2 className="text-white font-Cormorant-upright lg:text-[34px] md:text-2xl text-[26px]">
-              The Sharma Family
-            </h2>
+            <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
+              With the joyful hearts and blessings from Our GrandParents <br />
+              <span className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[20px]">
+                dadiji & dadaji
+              </span>
+            </p>
+
           </div>
 
           <div className="mt-8 text-center">
@@ -283,29 +284,27 @@ export default function Home() {
             </p>
 
             <h2 className="text-white font-Cormorant-upright text-center mt-14
-            md:text-5xl text-[64px] lg:text-[100px] leading-tight font-bold">
-              Garima
+            md:text-5xl text-[37px] lg:text-[60px] leading-tight font-bold">
+              Palash Rajesh Chhabada
             </h2>
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl mt-2 text-[16px]">
-              (Daughter of Mrs. Sunita & Ramautar Sharma) <br />
-              (Granddaughter of late Smt. Banarsi Devi & late Shri Hanuman Prasad Sharma)
+              (Son of Mrs. Roshni Chhabada & Mr. Rajesh Milluram Chhabada)
             </p>
 
 
             <h2 className="text-white font-Cormorant-upright text-center mt-4
-            text-[64px] sm:text-7xl lg:text-[100px] leading-tight font-bold">
+            text-[37px] sm:text-7xl lg:text-[60px] leading-tight font-bold">
               <span className="text-white font-Cormorant-upright text-center lg:mt-10 mt-4 
-            md:text-5xl text-[82px] lg:text-[150px] leading-tight">&</span>   <br />
-              Vishal
+            md:text-7xl text-[60px] lg:text-[100px] leading-tight">&</span>   <br />
+              Srishti Vijay jugani
             </h2>
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[16px] mt-2">
-              (Son of Mrs. Binita & Mr. Binay Kumar Thakur) <br />
-              (Grandson of late Smt. Indrason Devi & Late Shri Maharaj Thakur)
+              (Daughter of Mr. Vijay Jugani and Mrs. Payal Jugani)
             </p>
 
-            <p className="text-white font-Cormorant-upright lg:text-3xl md:text-2xl text-[24px] mt-8">
+            <p className="text-white font-Cormorant-upright lg:text-3xl md:text-2xl text-[24px] mt-10">
               On the following events
             </p>
           </div>
@@ -320,7 +319,7 @@ export default function Home() {
                     className="lg:w-80 w-70 sm:w-76 h-auto"
                   />
 
-                  <h2 className="text-white font-Cormorant-upright lg:text-[45px] md:text-2xl text-[37px] mt-4 font-bold">
+                  <h2 className="text-white font-Cormorant-upright lg:text-[40px] md:text-2xl text-[32px] mt-4 font-bold">
                     {event.title_ceremony}
                   </h2>
 
@@ -344,13 +343,10 @@ export default function Home() {
           <div className="flex flex-col-1 justify-center items-center mt-16">
             <p className="text-white font-Cormorant-upright text-[14px] sm:text-base mt-2 text-center">
               <span className="text-[24px] uppercase font-bold">Venue</span>  <br />
-              <span className="text-[24px] ">Hotel Prince Garden</span> <br />
-              <span className="text-[20px]">13, Vapi - Daman Main Rd, <br />
-                Somanth, Atiyawad, Ringanwada, Daman, <br />
-                Dadra and Nagar Haveli and Daman <br />
-                and Diu 396210</span> <br />
+              <span className="text-[24px] ">The Grand Rudraksh</span> <br />
+              <span className="text-[20px]">WRWP+WG7, Amravati, Masod,<br /> Maharashtra 444602</span> <br />
               <a
-                href="https://maps.app.goo.gl/PhQbSuw2f2EReetR8"
+                href="https://maps.app.goo.gl/R1fGAWfzYM1yUJVx9"
                 className="text-white underline md:text-sm text-[18px] mt-2 font-cormorant"
                 target="_blank"
               >
@@ -412,9 +408,9 @@ export default function Home() {
           />
         </picture>
 
-        <p className="absolute md:top-50 lg:top-110 top-55 left-0 w-full text-center text-[#071949] font-Cormorant-upright lg:text-[50px] md:text-2xl text-[32px] z-10 font-bold">
-          #VishalGotGarima
-        </p>
+        {/* <p className="absolute md:top-50 lg:top-110 top-55 left-0 w-full text-center text-[#071949] font-Cormorant-upright lg:text-[50px] md:text-2xl text-[32px] z-10 font-bold">
+          #Srishti Vijay juganiGotPalash Rajesh chhabada
+        </p> */}
       </div>
 
 

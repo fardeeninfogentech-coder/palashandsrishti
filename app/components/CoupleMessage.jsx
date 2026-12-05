@@ -58,25 +58,25 @@ export default function CoupleMessage() {
               className="mySwiper"
             >
               <SwiperSlide>
-                <img src="/assets/garima1.webp" />
+                <img src="/assets/Palash Rajesh chhabada1.webp" />
               </SwiperSlide>
               <SwiperSlide>
-                <img src="/assets/garima2.webp" />
-              </SwiperSlide>
-
-              <SwiperSlide>
-                <img src="/assets/garima3.webp" />
+                <img src="/assets/Palash Rajesh chhabada2.webp" />
               </SwiperSlide>
 
               <SwiperSlide>
-                <img src="/assets/garima4.webp" />
-              </SwiperSlide>
-              <SwiperSlide>
-                <img src="/assets/garima5.webp" />
+                <img src="/assets/Palash Rajesh chhabada3.webp" />
               </SwiperSlide>
 
               <SwiperSlide>
-                <img src="/assets/garima6.webp" />
+                <img src="/assets/Palash Rajesh chhabada4.webp" />
+              </SwiperSlide>
+              <SwiperSlide>
+                <img src="/assets/Palash Rajesh chhabada5.webp" />
+              </SwiperSlide>
+
+              <SwiperSlide>
+                <img src="/assets/Palash Rajesh chhabada6.webp" />
               </SwiperSlide>
             </Swiper>
           </div>
