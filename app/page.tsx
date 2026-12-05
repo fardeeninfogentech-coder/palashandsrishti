@@ -265,7 +265,7 @@ export default function Home() {
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
              With the heavenly blessings of Our GrandParents <br />
               <span className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
-                Late Shri Miluram Chhabada & Smt Mansha Chhabada
+                Late Shri Miluram Chhabada & Smt. Mansha Chhabada
               </span>
             </p>
 
