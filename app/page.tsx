@@ -265,7 +265,7 @@ export default function Home() {
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
              With the heavenly blessings of Our GrandParents <br />
               <span className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
-                Late Shri Miluram Chhabada Smt Mansha Chhabada
+                Late Shri Miluram Chhabada & Smt Mansha Chhabada
               </span>
             </p>
 
@@ -299,7 +299,7 @@ export default function Home() {
             </h2>
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[16px] mt-2">
-              (Daughter of Mr. Vijay Jugani and Mrs. Payal Jugani)
+              (Daughter of Mrs. Payal Jugani and Mr. Vijay Jugani)
             </p>
 
             <p className="text-white font-Cormorant-upright lg:text-3xl md:text-2xl text-[24px] mt-10">
