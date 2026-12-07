@@ -11,7 +11,7 @@ export default function CoupleMessage() {
   return (
     <>
       <div className="bg-[url('/assets/couple_bg.png')] bg-cover bg-no-repeat">
-        <div className="lg:h-320 md:h-230 h-440 pt-2">
+        <div className="lg:h-470 md:h-400 h-520 pt-2">
           <h1 className="lg:text-[40px] md:text-3xl text-[44px] text-center text-[#FFF5B9] lg:pt-30 pt-12 font-parisienne">
             A message from the couple
           </h1>
@@ -61,7 +61,7 @@ export default function CoupleMessage() {
                 <img src="/assets/palash1.webp" />
               </SwiperSlide>
               <SwiperSlide>
-                <img src="/assets/palash1.webp" />
+                <img src="/assets/palash2.webp" />
               </SwiperSlide>
 
              
