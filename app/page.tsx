@@ -74,7 +74,7 @@ export default function Home() {
       venue_address: <>Old bypass, Nimbhora, MIDC, Badnera Rd, <br /> Amravati, Maharashtra 444605</>,
       time: "12:00 pm onwards",
       link: "https://maps.app.goo.gl/M5JXhzABf3duaxNz7?g_st=ic",
-      lunch:"Followed by Lunch - 2:00pm",
+      lunch:"Followed by Lunch - 2:00 pm",
     },
 
 
