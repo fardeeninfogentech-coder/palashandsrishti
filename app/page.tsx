@@ -393,7 +393,7 @@ export default function Home() {
 
 
 
-      <div className="w-full relative">
+      {/* <div className="w-full relative">
         <picture className="block w-full">
           <source
             media="(min-width: 768px)"
@@ -407,10 +407,8 @@ export default function Home() {
           />
         </picture>
 
-        {/* <p className="absolute md:top-50 lg:top-110 top-55 left-0 w-full text-center text-[#071949] font-Cormorant-upright lg:text-[50px] md:text-2xl text-[32px] z-10 font-bold">
-          #Srishti Vijay juganiGotPalash Rajesh chhabada
-        </p> */}
-      </div>
+       
+      </div> */}
 
 
 
