@@ -74,6 +74,7 @@ export default function Home() {
       venue_address: <>Old bypass, Nimbhora, MIDC, Badnera Rd, <br /> Amravati, Maharashtra 444605</>,
       time: "12:00 pm onwards",
       link: "https://maps.app.goo.gl/M5JXhzABf3duaxNz7?g_st=ic",
+      lunch:"Followed by Lunch - 2:00pm",
     },
 
 
@@ -265,7 +266,8 @@ export default function Home() {
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
              With the heavenly blessings of Our GrandParents <br />
               <span className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
-                Late Shri Miluram Chhabada & Smt. Mansha Chhabada
+                Late Shri Miluram Chhabada & Smt. Mansha Chhabada <br/>
+                Late Chandrabhan Chhabada
               </span>
             </p>
 
@@ -283,7 +285,7 @@ export default function Home() {
 
             <h2 className="text-white font-Cormorant-upright text-center mt-14
             md:text-5xl text-[37px] lg:text-[60px] leading-tight font-bold">
-              Palash Rajesh Chhabada
+              Palash Chhabada
             </h2>
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl mt-2 text-[16px]">
@@ -295,7 +297,7 @@ export default function Home() {
             text-[37px] sm:text-7xl lg:text-[60px] leading-tight font-bold">
               <span className="text-white font-Cormorant-upright text-center lg:mt-10 mt-4 
             md:text-7xl text-[60px] lg:text-[100px] leading-tight">&</span>   <br />
-              Srishti Vijay Jugani
+              Srishti Jugani
             </h2>
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[16px] mt-2">
@@ -323,10 +325,9 @@ export default function Home() {
 
                   <p className="text-white font-Cormorant-upright text-[14px] sm:text-base mt-2">
                     <span className="text-[22px]">{event.date}</span>  <br />
-                    <span className="text-[22px]">  {event.time} </span>
+                    <span className="text-[22px]">  {event.time} </span> <br/>
+                     <span className="text-[22px]">  {event.lunch} </span>
                   </p>
-
-
 
 
                 </div>
@@ -342,7 +343,7 @@ export default function Home() {
             <p className="text-white font-Cormorant-upright text-[14px] sm:text-base mt-2 text-center">
               <span className="text-[24px] uppercase font-bold">Venue</span>  <br />
               <span className="text-[24px] ">The Grand Rudraksh</span> <br />
-              <span className="text-[20px]">WRWP+WG7, Amravati, Masod,<br /> Maharashtra 444602</span> <br />
+              <span className="text-[20px]">Amravati, Maharashtra</span> <br />
               <a
                 href="https://maps.app.goo.gl/R1fGAWfzYM1yUJVx9"
                 className="text-white underline md:text-sm text-[18px] mt-2 font-cormorant"
