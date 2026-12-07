@@ -63,7 +63,15 @@ export default function CoupleMessage() {
               <SwiperSlide>
                 <img src="/assets/palash2.webp" />
               </SwiperSlide>
-
+<SwiperSlide>
+                <img src="/assets/palash3.webp" />
+              </SwiperSlide>
+              <SwiperSlide>
+                <img src="/assets/palash4.webp" />
+              </SwiperSlide>
+              <SwiperSlide>
+                <img src="/assets/palash5.webp" />
+              </SwiperSlide>
              
             </Swiper>
           </div>

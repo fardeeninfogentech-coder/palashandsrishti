@@ -266,8 +266,8 @@ export default function Home() {
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
              With the heavenly blessings of Our GrandParents <br />
               <span className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[18px]">
-                Late Shri Miluram Chhabada & Smt. Mansha Chhabada <br/>
-                Late Chandrabhan Chhabada
+                Late Shri Miluram Chhabada & Late Shri Chandrabhan Chhabada <br/>
+                
               </span>
             </p>
 
@@ -280,12 +280,15 @@ export default function Home() {
             </h2>
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[19px] mt-6">
-              you to join us in the wedding celebrations of
+              you to join us in the wedding celebrations of 
+            </p>
+             <p className="text-white font-Cormorant-upright lg:text-[26px] md:text-2xl text-[17px] mt-6">
+              The Grandson of Smt. Mansha Devi Miluram Chhabada
             </p>
 
             <h2 className="text-white font-Cormorant-upright text-center mt-14
-            md:text-5xl text-[37px] lg:text-[60px] leading-tight font-bold">
-              Palash Chhabada
+            md:text-5xl text-[45px] lg:text-[60px] leading-tight font-bold">
+              Palash
             </h2>
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl mt-2 text-[16px]">
@@ -294,10 +297,10 @@ export default function Home() {
 
 
             <h2 className="text-white font-Cormorant-upright text-center mt-4
-            text-[37px] sm:text-7xl lg:text-[60px] leading-tight font-bold">
+            text-[45px] sm:text-7xl lg:text-[60px] leading-tight font-bold">
               <span className="text-white font-Cormorant-upright text-center lg:mt-10 mt-4 
-            md:text-7xl text-[60px] lg:text-[100px] leading-tight">&</span>   <br />
-              Srishti Jugani
+            md:text-7xl text-[50px] lg:text-[100px] leading-tight">&</span>   <br />
+              Srishti
             </h2>
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[16px] mt-2">
