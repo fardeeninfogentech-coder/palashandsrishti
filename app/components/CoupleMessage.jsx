@@ -22,7 +22,7 @@ export default function CoupleMessage() {
             journey even more special, we're so excited to celebrate this
             together!
           </h2>
-          {/* <div className="w-full md:mt-32 mt-12">
+          <div className="w-full md:mt-32 mt-12">
             <Swiper
               effect={"coverflow"}
               centeredSlides={true}
@@ -58,28 +58,15 @@ export default function CoupleMessage() {
               className="mySwiper"
             >
               <SwiperSlide>
-                <img src="/assets/Palash Rajesh chhabada1.webp" />
+                <img src="/assets/palash1.webp" />
               </SwiperSlide>
               <SwiperSlide>
-                <img src="/assets/Palash Rajesh chhabada2.webp" />
+                <img src="/assets/palash1.webp" />
               </SwiperSlide>
 
-              <SwiperSlide>
-                <img src="/assets/Palash Rajesh chhabada3.webp" />
-              </SwiperSlide>
-
-              <SwiperSlide>
-                <img src="/assets/Palash Rajesh chhabada4.webp" />
-              </SwiperSlide>
-              <SwiperSlide>
-                <img src="/assets/Palash Rajesh chhabada5.webp" />
-              </SwiperSlide>
-
-              <SwiperSlide>
-                <img src="/assets/Palash Rajesh chhabada6.webp" />
-              </SwiperSlide>
+             
             </Swiper>
-          </div> */}
+          </div>
 
           <h1 className=" lg:text-[100px] text-[60px] md:text-3xl text-center text-[#FFF5B9] lg:pt-32 pt-12 font-parisienne">
             A Guide for <br /> Guests
