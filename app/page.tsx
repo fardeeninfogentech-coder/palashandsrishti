@@ -67,7 +67,7 @@ export default function Home() {
 
 
     {
-      title_ceremony: "Baarat (Dhol & Dhoom)",
+      title_ceremony: "Barat (Dhol & Dhoom)",
       image: "/assets/sangeet.webp",
       date: "Monday, January 18th 2027",
       venue: "The Laali Imperial",
