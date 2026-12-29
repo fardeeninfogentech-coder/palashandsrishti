@@ -323,20 +323,17 @@ export default function Home() {
                     className="lg:w-80 w-70 sm:w-76 h-auto"
                   />
 
-                  <h2 className="text-white font-Cormorant-upright lg:text-[40px] md:text-2xl text-[32px] mt-4 font-bold">
+ {event.title_ceremony_sehra && (
+  <p className="text-white font-Cormorant-upright lg:text-[40px] md:text-2xl text-[32px] mt-4 font-bold">
+  
+      {event.title_ceremony_sehra}
+   
+  </p>
+)}        
+                  <h2 className="text-white font-Cormorant-upright lg:text-[40px] md:text-2xl text-[32px] font-bold">
                     {event.title_ceremony}
                   </h2>
-                  
- {event.title_ceremony_sehra && (
-  <p className="text-white font-Cormorant-upright text-[14px] sm:text-base">
-    <span className="text-[24px]">
-      {event.title_ceremony_sehra}
-    </span>
-  </p>
-)}
-
-
-                  
+                           
                   <p className="text-white font-Cormorant-upright text-[14px] sm:text-base mt-2">
                     <span className="text-[22px]">{event.date}</span>  <br />
                     <span className="text-[22px]">  {event.time} </span> <br/>
