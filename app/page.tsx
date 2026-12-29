@@ -50,7 +50,7 @@ export default function Home() {
       date: "Sunday, January 17th 2027",
       venue: "The Laali Imperial",
       venue_address: <>Old bypass, Nimbhora, MIDC, Badnera Rd, <br /> Amravati, Maharashtra 444605</>,
-      time: "2:00 pm onwards",
+      time: "11:00 am onwards",
       link: "https://maps.app.goo.gl/M5JXhzABf3duaxNz7?g_st=ic",
     },
 
@@ -68,6 +68,7 @@ export default function Home() {
 
     {
       title_ceremony: "Barat (Dhol & Dhoom)",
+      title_ceremony_sehra:"Sehra bandhan - 11 am",
       image: "/assets/sangeet.webp",
       date: "Monday, January 18th 2027",
       venue: "The Laali Imperial",
