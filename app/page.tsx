@@ -327,7 +327,7 @@ export default function Home() {
                     {event.title_ceremony}
                   </h2>
  <p className="text-white font-Cormorant-upright text-[14px] sm:text-base">
-                    <span className="text-[22px]">{event.title_ceremony_sehra}</span>  <br /> </p>p>
+                    <span className="text-[22px]">{event.title_ceremony_sehra}</span>  <br /> </p>
                   <p className="text-white font-Cormorant-upright text-[14px] sm:text-base mt-2">
                     <span className="text-[22px]">{event.date}</span>  <br />
                     <span className="text-[22px]">  {event.time} </span> <br/>
